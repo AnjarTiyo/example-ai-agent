@@ -1,0 +1,65 @@
+{
+  "tickets": [
+    {
+      "ticketId": "TKT-1732867200000-a1b2c",
+      "userId": "user123",
+      "userName": "Budi Santoso",
+      "complaint": "Aplikasi sering crash ketika membuka halaman laporan",
+      "status": "open",
+      "priority": "high",
+      "createdAt": "2024-11-29T10:00:00.000Z",
+      "updatedAt": "2024-11-29T10:00:00.000Z",
+      "resolvedAt": null,
+      "notes": []
+    },
+    {
+      "ticketId": "TKT-1732870800000-d3e4f",
+      "userId": "user456",
+      "userName": "Siti Nurhaliza",
+      "complaint": "Tidak bisa login dengan username yang benar",
+      "status": "in_progress",
+      "priority": "high",
+      "createdAt": "2024-11-29T11:00:00.000Z",
+      "updatedAt": "2024-11-29T11:30:00.000Z",
+      "resolvedAt": null,
+      "notes": [
+        {
+          "timestamp": "2024-11-29T11:30:00.000Z",
+          "message": "Tim sedang investigasi issue login",
+          "author": "Support Agent"
+        }
+      ]
+    },
+    {
+      "ticketId": "TKT-1732874400000-g5h6i",
+      "userId": "pelanggan001",
+      "userName": "Ahmad Wijaya",
+      "complaint": "Data tidak tersinkronisasi dengan benar",
+      "status": "resolved",
+      "priority": "medium",
+      "createdAt": "2024-11-29T12:00:00.000Z",
+      "updatedAt": "2024-11-29T14:00:00.000Z",
+      "resolvedAt": "2024-11-29T14:00:00.000Z",
+      "notes": [
+        {
+          "timestamp": "2024-11-29T13:00:00.000Z",
+          "message": "Issue ditemukan di sinkronisasi database",
+          "author": "Tech Support"
+        },
+        {
+          "timestamp": "2024-11-29T14:00:00.000Z",
+          "message": "Issue telah diperbaiki dan diverifikasi",
+          "author": "Tech Support"
+        }
+      ]
+    }
+  ],
+  "statistics": {
+    "totalTickets": 3,
+    "openTickets": 1,
+    "inProgressTickets": 1,
+    "resolvedTickets": 1,
+    "closedTickets": 0,
+    "lastUpdated": "2024-11-29T14:00:00.000Z"
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "ticketId": "TKT-1732867200000-EXAMPLE01",
+    "userId": "user123",
+    "userName": "Budi Santoso",
+    "complaint": "Aplikasi sering crash saat membuka halaman transaksi. Sudah coba restart tapi masih sama.",
+    "status": "in-progress",
+    "priority": "high",
+    "createdAt": "2025-11-28T10:30:00.000Z",
+    "updatedAt": "2025-11-28T14:20:00.000Z",
+    "notes": [
+      "[2025-11-28T14:20:00.000Z] Tim developer sedang investigasi issue ini"
+    ]
+  },
+  {
+    "ticketId": "TKT-1732867300000-EXAMPLE02",
+    "userId": "user456",
+    "userName": "Siti Nurhaliza",
+    "complaint": "Tidak bisa login dengan password yang benar. Sudah reset password tapi tetap tidak bisa.",
+    "status": "resolved",
+    "priority": "high",
+    "createdAt": "2025-11-27T09:15:00.000Z",
+    "updatedAt": "2025-11-28T11:00:00.000Z",
+    "resolvedAt": "2025-11-28T11:00:00.000Z",
+    "notes": [
+      "[2025-11-28T10:00:00.000Z] Issue ditemukan: cache browser",
+      "[2025-11-28T11:00:00.000Z] Customer diminta clear cache, berhasil login"
+    ]
+  },
+  {
+    "ticketId": "TKT-1732867400000-EXAMPLE03",
+    "userId": "pelanggan001",
+    "userName": "Ahmad Wijaya",
+    "complaint": "Proses pembayaran gagal terus. Saldo cukup tapi transaksi ditolak.",
+    "status": "open",
+    "priority": "high",
+    "createdAt": "2025-11-29T08:00:00.000Z",
+    "updatedAt": "2025-11-29T08:00:00.000Z",
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1732867500000-EXAMPLE04",
+    "userId": "user123",
+    "userName": "Budi Santoso",
+    "complaint": "Notifikasi tidak muncul untuk transaksi masuk",
+    "status": "open",
+    "priority": "medium",
+    "createdAt": "2025-11-29T09:30:00.000Z",
+    "updatedAt": "2025-11-29T09:30:00.000Z",
+    "notes": []
+  },
+  {
+    "ticketId": "TKT-1732867600000-EXAMPLE05",
+    "userId": "customer789",
+    "userName": "Rina Susanti",
+    "complaint": "Fitur export data tidak berfungsi, file yang didownload kosong",
+    "status": "closed",
+    "priority": "low",
+    "createdAt": "2025-11-25T14:00:00.000Z",
+    "updatedAt": "2025-11-26T16:30:00.000Z",
+    "resolvedAt": "2025-11-26T16:00:00.000Z",
+    "notes": [
+      "[2025-11-26T15:00:00.000Z] Bug fix deployed ke production",
+      "[2025-11-26T16:00:00.000Z] Customer konfirmasi issue sudah resolved",
+      "[2025-11-26T16:30:00.000Z] Ticket ditutup"
+    ]
+  }
+]
